@@ -1,0 +1,27 @@
+========================================================================
+PORTFOLIO PHOTOGRAPHIQUE BAPT4PIC — PRÊT À DÉPLOYER (39 PHOTOS INCLUSES)
+========================================================================
+
+Toutes vos photos ont déjà été extraites, optimisées pour le web et placées
+dans leurs dossiers respectifs :
+
+1. images/boxe/ (18 photos)
+   - photo-principale-boxe.jpg (couverture) + les 17 photos du dossier Boxe
+
+2. images/basket/ (9 photos)
+   - photo-principale-basket.jpg (couverture) + les 8 photos du dossier Basket 2026
+
+3. images/marseille/ (11 photos)
+   - photo-principale-marseille.jpg (couverture) + les 10 photos du dossier Marseille
+
+4. images/tennis/ (1 photo)
+   - photo-principale-tennis.jpg (couverture)
+
+------------------------------------------------------------------------
+MISE EN LIGNE SUR GITHUB + NETLIFY :
+------------------------------------------------------------------------
+1. Décompressez cette archive ZIP sur votre ordinateur.
+2. Ouvrez le dossier `bapt4pic_portfolio_complet` et glissez-déposez tout son
+   contenu (index.html, css/, js/, images/) sur votre dépôt GitHub.
+3. Netlify déploie automatiquement le site avec toutes les galeries actives.
+========================================================================
